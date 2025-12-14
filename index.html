@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>for you 🤍</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <audio id="bgMusic" loop>
+      <source
+        src="https://www.bensound.com/bensound-music/bensound-romantic.mp3"
+        type="audio/mpeg"
+      />
+    </audio>
+  </head>
+  <body>
+    <main class="container">
+      <section id="step-1" class="step active">
+        <button id="btnHai" class="btn primary">Hayy</button>
+      </section>
+
+      <section id="step-2" class="step">
+        <p class="question">mw liat yang buat aku bahagia??</p>
+        <div class="actions">
+          <button id="btnMau" class="btn primary">Mawu</button>
+          <button id="btnTidak" class="btn danger">Gak mw</button>
+        </div>
+      </section>
+
+      <section id="step-3" class="step">
+        <div class="book">
+          <button class="nav prev">"<"</button>
+          <img src="img/1.jpg" alt="lovee" id="photo" />
+          <button class="nav next">">"</button>
+        </div>
+        <p class="page-indicator" id="page-indicator"></p>
+      </section>
+
+      <script src="script.js"></script>
+    </main>
+  </body>
+</html>
